@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>내 소개 페이지</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">모바일 소개 홈페이지</p>
+        <h1 id="name">Loading...</h1>
+          <p id="role">나를 소개하는 페이지입니다.</p>
+          <p id="notice" class="notice" aria-live="polite"></p>
+      </div>
+    </header>
+
+    <main class="content">
+      <section class="card">
+        <h2>소개</h2>
+        <p id="about">프로필 정보를 불러오는 중입니다.</p>
+      </section>
+
+      <section class="card">
+        <h2>기술 / 관심사</h2>
+        <ul id="skills" class="tag-list"></ul>
+      </section>
+
+      <section class="card contact-card">
+        <h2>연락처</h2>
+        <p><strong>위치:</strong> <span id="location"></span></p>
+        <p><strong>이메일:</strong> <a id="email" href="#"></a></p>
+        <p><strong>웹:</strong> <a id="website" href="#" target="_blank" rel="noopener"></a></p>
+      </section>
+
+      <section class="card editor-card">
+        <div class="editor-header">
+          <h2>소개 내용 수정</h2>
+          <div class="editor-actions">
+            <button id="applyBtn" class="primary">적용</button>
+            <button id="resetBtn" class="secondary">기본값 복원</button>
+          </div>
+        </div>
+        <p>아래 JSON을 수정한 다음 적용을 누르면 페이지에 반영됩니다.</p>
+        <textarea id="jsonEditor" rows="12"></textarea>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
